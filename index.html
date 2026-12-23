@@ -1,59 +1,223 @@
+
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap"
-      rel="stylesheet"
-    />
-    <!-- CSS Styles Sheet -->
-    <link rel="stylesheet" href="css/styles.css" />
-    <title>Do You Love Me?</title>
-  </head>
-  <body>
-    <div class="question-container container">
-      <div
-        class="tenor-gif-embed"
-        data-postid="25789758"
-        data-share-method="host"
-        data-width="100%"
-      >
-        <a href="https://tenor.com/view/tkthao219-bubududu-gif-25789758"
-          >Tkthao219 Bubududu Sticker</a
-        >from
-        <a href="https://tenor.com/search/tkthao219-stickers"
-          >Tkthao219 Stickers</a
-        >
-      </div>
-      <script
-        type="text/javascript"
-        async
-        src="https://tenor.com/embed.js"
-      ></script>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-      <h2 class="question">Do you love me?</h2>
-      <div class="button-container">
-        <button class="yes-btn btn js-yes-btn">Yes</button>
-        <button class="no-btn btn js-no-btn">No</button>
-      </div>
-    </div>
-    <div class="result-container container">
-      <video class="gif-result" src="cute-love-gif.mp4" autoplay loop></video>
-      <h2>I knew it😍!</h2>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <title>Do You Love Me? ❤️</title>
+
+  <style>
+    .result-container {
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 10px;
+    }
+
+    .bouquet {
+      width: min(320px, 90vw);
+      animation: bouquetAppear 1.2s ease forwards;
+    }
+
+    .love-message {
+      color: #ff4f87;
+      font-family: 'Quicksand', sans-serif;
+      font-size: clamp(23px, 6vw, 32px);
+      font-weight: 700;
+      text-align: center;
+      margin-top: 10px;
+      animation: messageAppear 1.5s ease forwards;
+    }
+
+    @keyframes bouquetAppear {
+      from {
+        opacity: 0;
+        transform: scale(0.5) translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+      }
+    }
+
+    @keyframes messageAppear {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- QUESTION SCREEN -->
+  <div class="question-container container">
+
+    <div
+      class="tenor-gif-embed"
+      data-postid="25789758"
+      data-share-method="host"
+      data-width="100%"
+    >
+      <a href="https://tenor.com/view/tkthao219-bubududu-gif-25789758">
+        Tkthao219 Bubududu Sticker
+      </a>
+      from
+      <a href="https://tenor.com/search/tkthao219-stickers">
+        Tkthao219 Stickers
+      </a>
     </div>
 
-    <div class="cssload-main">
-      <div class="cssload-heart">
-        <span class="cssload-heartL"></span>
-        <span class="cssload-heartR"></span>
-        <span class="cssload-square"></span>
-      </div>
-      <div class="cssload-shadow"></div>
+    <script
+      type="text/javascript"
+      async
+      src="https://tenor.com/embed.js"
+    ></script>
+
+    <h2 class="question">Do you love me?</h2>
+
+    <div class="button-container">
+      <button class="yes-btn btn js-yes-btn">Yes</button>
+      <button class="no-btn btn js-no-btn">No</button>
     </div>
-    <script src="js/script.js"></script>
-  </body>
+
+  </div>
+
+
+  <!-- FINAL LOVE SCREEN -->
+  <div class="result-container container">
+
+    <div class="bouquet">
+
+      <svg viewBox="0 0 320 300"
+           width="100%"
+           xmlns="http://www.w3.org/2000/svg">
+
+        <!-- Stems -->
+        <g fill="none" stroke="#387447" stroke-width="5" stroke-linecap="round">
+          <path d="M155 135 Q145 200 125 265"/>
+          <path d="M155 135 Q170 205 195 265"/>
+          <path d="M155 135 Q155 210 160 270"/>
+          <path d="M100 115 Q125 195 145 265"/>
+          <path d="M210 115 Q185 195 175 265"/>
+        </g>
+
+        <!-- Leaves -->
+        <g fill="#438c52">
+          <ellipse cx="120" cy="205" rx="10" ry="25"
+                   transform="rotate(-48 120 205)"/>
+          <ellipse cx="195" cy="205" rx="10" ry="25"
+                   transform="rotate(48 195 205)"/>
+          <ellipse cx="143" cy="225" rx="9" ry="22"
+                   transform="rotate(-40 143 225)"/>
+          <ellipse cx="177" cy="230" rx="9" ry="22"
+                   transform="rotate(40 177 230)"/>
+        </g>
+
+        <!-- Rose 1 -->
+        <g transform="translate(75 90)">
+          <circle r="28" fill="#c90032"/>
+          <path d="M-18 -4 Q-8 -30 9 -15 Q28 -5 12 9
+                   Q-4 23 -18 5 Q-28 -12 -8 -15
+                   Q8 -18 8 0 Q5 12 -8 8"
+                fill="#ff3157"/>
+          <circle r="8" fill="#9f0028"/>
+        </g>
+
+        <!-- Rose 2 -->
+        <g transform="translate(125 57)">
+          <circle r="30" fill="#d50038"/>
+          <path d="M-20 -5 Q-8 -33 10 -17 Q29 -5 13 12
+                   Q-5 25 -20 5 Q-29 -13 -8 -17
+                   Q10 -18 10 2 Q5 14 -9 8"
+                fill="#ff4266"/>
+          <circle r="9" fill="#a0002b"/>
+        </g>
+
+        <!-- Rose 3 -->
+        <g transform="translate(185 57)">
+          <circle r="30" fill="#d50038"/>
+          <path d="M-20 -5 Q-8 -33 10 -17 Q29 -5 13 12
+                   Q-5 25 -20 5 Q-29 -13 -8 -17
+                   Q10 -18 10 2 Q5 14 -9 8"
+                fill="#ff4266"/>
+          <circle r="9" fill="#a0002b"/>
+        </g>
+
+        <!-- Rose 4 -->
+        <g transform="translate(240 90)">
+          <circle r="28" fill="#c90032"/>
+          <path d="M-18 -4 Q-8 -30 9 -15 Q28 -5 12 9
+                   Q-4 23 -18 5 Q-28 -12 -8 -15
+                   Q8 -18 8 0 Q5 12 -8 8"
+                fill="#ff3157"/>
+          <circle r="8" fill="#9f0028"/>
+        </g>
+
+        <!-- Center Rose -->
+        <g transform="translate(155 112)">
+          <circle r="31" fill="#e0003e"/>
+          <path d="M-20 -5 Q-8 -33 10 -17 Q29 -5 13 12
+                   Q-5 25 -20 5 Q-29 -13 -8 -17
+                   Q10 -18 10 2 Q5 14 -9 8"
+                fill="#ff5374"/>
+          <circle r="9" fill="#a0002b"/>
+        </g>
+
+        <!-- Bouquet Wrapping -->
+        <path d="M90 145 Q155 175 220 145
+                 L185 265 Q155 285 125 265 Z"
+              fill="#f4d9df"
+              stroke="#dca9b7"
+              stroke-width="2"/>
+
+        <path d="M90 145 Q155 190 220 145
+                 L205 175 Q155 210 105 175 Z"
+              fill="#fff0f3"/>
+
+        <!-- Ribbon -->
+        <path d="M140 205 Q155 195 170 205
+                 L165 222 L145 222 Z"
+              fill="#c90042"/>
+
+        <path d="M145 218 L120 240 L140 238 L155 222 Z"
+              fill="#e52d58"/>
+
+        <path d="M165 218 L190 240 L170 238 L155 222 Z"
+              fill="#e52d58"/>
+
+      </svg>
+
+    </div>
+
+    <h2 class="love-message">
+      I love you too, Venkyy! &lt;3 ❤️
+    </h2>
+
+  </div>
+
+
+  <!-- HEART LOADING ANIMATION -->
+  <div class="cssload-main">
+    <div class="cssload-heart">
+      <span class="cssload-heartL"></span>
+      <span class="cssload-heartR"></span>
+      <span class="cssload-square"></span>
+    </div>
+
+    <div class="cssload-shadow"></div>
+  </div>
+
+
+  <!-- ORIGINAL JAVASCRIPT -->
+  <script src="js/script.js"></script>
+
+</body>
 </html>
